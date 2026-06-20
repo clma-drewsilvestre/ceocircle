@@ -1,0 +1,9 @@
+# Source images — already embedded as base64 inside index.html, not needed in the repo
+avatar.jpg.png
+avatar.jpg.jpg
+seal.png.png
+*.psd
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
