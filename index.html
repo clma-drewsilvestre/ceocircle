@@ -1099,6 +1099,11 @@ function buildPayload(lead){
     overallScore: r.overall,
     tier: r.tier.label,
     dimensionScores: r.dimDisplay,
+    // priorities sent as three flat fields so they map cleanly in Make/Sheets
+    // (an array only exposes item 1 in Make's dropdown). topPriorities kept for reference.
+    priority1: PRIORITY_LIB[r.prioKeys[0]].title,
+    priority2: PRIORITY_LIB[r.prioKeys[1]].title,
+    priority3: PRIORITY_LIB[r.prioKeys[2]].title,
     topPriorities: r.prioKeys.map(k => PRIORITY_LIB[k].title)
   };
 }
